@@ -18,21 +18,22 @@ const createScene = function () {
 
   const camera = new BABYLON.ArcRotateCamera('camera', 0, 0, 10, new BABYLON.Vector3(0, 0, 0), scene);
   camera.attachControl(true);
-  camera.setPosition(new BABYLON.Vector3(0, 0, -1));
+  camera.setPosition(new BABYLON.Vector3(90, 40, 30));
   // This is to limit the Beta Variable (Up and Down Arc) camera rotation long Z (which is Y in Blender) in it's upper and lower rotations
-  // camera.lowerBetaLimit = Math.PI / 4;
-  // camera.upperBetaLimit = Math.PI / 2;
+  //camera.lowerBetaLimit = Math.PI / 5;
+  //camera.upperBetaLimit = Math.PI / 2;
   // This is to limit the Alpha Variable (left and right Arc) camera rotation long X in it's upper and lower rotations
   //camera.lowerAlphaLimit = Math.PI / 4;
   //camera.upperAlphaLimit = Math.PI / 2;
   // This sets limits to how far the user can zoom in and out from the target
   camera.minZ = 0;
-  camera.lowerRadiusLimit = .5;
-  camera.upperRadiusLimit = 15;
+  camera.lowerRadiusLimit = 3;
+  camera.upperRadiusLimit = 7;
 
   // misc ArcRotation Camera Properties
   camera.panningSensibility = 0;
   camera.wheelPrecision = 250;
+  camera.wheelDeltaPercentage = 0.01;
   camera.useFramingBehavior = true;
   camera.useBouncingBehavior = false;
   camera.useAutoRotationBehavior = true;
