@@ -38,7 +38,7 @@ const createScene = function () {
   camera.useAutoRotationBehavior = true;
   camera.idleRotationWaitTime = 50000;
 
-  BABYLON.SceneLoader.ImportMeshAsync('', 'src/Models/', 'MasterSword_CellShaded_ModApplied.obj', scene);
+  BABYLON.SceneLoader.ImportMeshAsync('', 'src/Models/', 'Zephyr_Model_08-02-25.obj', scene);
 
   return scene;
 }
